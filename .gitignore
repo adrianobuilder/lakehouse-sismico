@@ -1,0 +1,16 @@
+.venv/
+.uv/
+.databricks/
+.databrickscfg*
+databricks.local.yml
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.geojson
+*.zip
